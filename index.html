@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ioannis Panagiotis Panigyrakis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061a1f);--ink:light-dark(#0b1517,#e6f2f3);--soft:light-dark(#48595d,#9fbcc1);--g:light-dark(#0f4c5c,#4fb3c4);--a:#f59e0b;--mist:light-dark(#e9f4f5,#0b262d);--line:light-dark(#d9e7e9,#1a3a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto}
+nav .scroll{display:flex;gap:18px;overflow-x:auto}
+nav .scroll a{flex:none;text-decoration:none;color:var(--soft);font-size:15px;padding:8px 0}
+nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--g)}
+</style>
+<nav><div class="wrap"><b>Ioannis Panagiotis Panigyrakis</b><div class="scroll"><a href="#work">Experience</a><a href="#labs">Projects</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#edu">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--mist)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:700}
+.hero .role{font-size:clamp(18px,2vw,22px);margin:14px 0 18px;color:var(--g);font-weight:600}
+.hero p{color:var(--soft);max-width:58ch;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--g)}
+.btn.p{background:var(--a);border-color:var(--a);color:#1c1303}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hero svg{width:100%;height:auto;display:block}
+.hero figcaption{font-size:13px;color:var(--soft);text-align:center;margin-top:6px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero"><div class="wrap">
+<div>
+<h1>Ioannis Panagiotis Panigyrakis</h1>
+<div class="role">Cybersecurity student &middot; Network technician &middot; OSINT</div>
+<p>BSc Cyber Security student at the University of Derby with hands-on networking experience. I designed and deployed a secure, segmented camp-wide network for the Hellenic Navy and maintained DSL/PSTN lines as an intern at Cosmote &ndash; Deutsche Telekom. Looking for an entry-level or part-time role in networking, IT support or cybersecurity.</p>
+<div class="btns"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="https://www.linkedin.com/in/ioannis-panigyrakis-8618a6247">LinkedIn</a></div>
+</div>
+<figure style="margin:0">
+<svg viewBox="0 0 600 420" role="img" aria-label="Illustration of the camp network: a Starlink dish on one building, a wireless bridge to a second building, and Wi-Fi access points covering the camp">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0e5"/><stop offset="1" stop-color="#e9f4f5"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9aa8"/><stop offset="1" stop-color="#0f4c5c"/></linearGradient>
+</defs>
+<rect width="600" height="420" rx="18" fill="url(#sky)"/>
+<path d="M0 300 Q150 280 300 296 T600 290 V420 H0Z" fill="url(#sea)" opacity=".55"/>
+<path d="M0 330 Q200 312 380 326 T600 322 V420 H0Z" fill="#0b2e36" opacity=".88"/>
+<!-- lighthouse far -->
+<g opacity=".6"><path d="M528 300 L536 222 L548 222 L556 300Z" fill="#fff"/><rect x="534" y="246" width="16" height="10" fill="#e6261f"/><rect x="537" y="270" width="12" height="10" fill="#e6261f"/><rect x="534" y="208" width="16" height="14" fill="#0b2e36"/><path d="M550 214 L600 196 L600 232Z" fill="#fbbf24" opacity=".7"/></g>
+<!-- building A -->
+<rect x="60" y="210" width="150" height="120" fill="#f8fbfb"/><rect x="60" y="210" width="34" height="120" fill="#d3e6e9"/>
+<rect x="52" y="202" width="166" height="12" fill="#0b2e36"/>
+<g fill="#a8d6dd"><rect x="110" y="236" width="24" height="22"/><rect x="150" y="236" width="24" height="22"/><rect x="110" y="276" width="24" height="22"/><rect x="150" y="276" width="24" height="22"/></g>
+<text x="135" y="350" font-size="13" text-anchor="middle" fill="#e6f2f3" font-family="Inter,sans-serif">Building A</text>
+<!-- dish -->
+<rect x="96" y="176" width="6" height="28" fill="#0b2e36"/>
+<ellipse cx="99" cy="172" rx="30" ry="8" fill="#ffffff" stroke="#0b2e36" stroke-width="3" transform="rotate(-18 99 172)"/>
+<g stroke="#f59e0b" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M112 146 q16 -18 38 -22"/><path d="M118 156 q22 -26 54 -32"/></g>
+<text x="190" y="118" font-size="13" fill="#0b2e36" font-family="Inter,sans-serif">Starlink uplink</text>
+<!-- building B -->
+<rect x="380" y="232" width="120" height="98" fill="#f8fbfb"/><rect x="380" y="232" width="28" height="98" fill="#d3e6e9"/>
+<rect x="372" y="224" width="136" height="12" fill="#0b2e36"/>
+<g fill="#a8d6dd"><rect x="424" y="256" width="22" height="20"/><rect x="460" y="256" width="22" height="20"/><rect x="424" y="290" width="22" height="20"/><rect x="460" y="290" width="22" height="20"/></g>
+<text x="440" y="350" font-size="13" text-anchor="middle" fill="#e6f2f3" font-family="Inter,sans-serif">Building B</text>
+<!-- bridge -->
+<rect x="196" y="186" width="16" height="12" rx="2" fill="#fff" stroke="#0b2e36" stroke-width="2"/>
+<rect x="386" y="208" width="16" height="12" rx="2" fill="#fff" stroke="#0b2e36" stroke-width="2"/>
+<path d="M212 192 L386 214" stroke="#f59e0b" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="300" y="186" font-size="13" text-anchor="middle" fill="#0b2e36" font-family="Inter,sans-serif">UniFi Building Bridge</text>
+<!-- APs -->
+<g id="ap"><circle r="9" fill="#fff" stroke="#0b2e36" stroke-width="2"/><circle r="3" fill="#f59e0b"/></g>
+<g stroke="#0f4c5c" stroke-width="2" fill="none" opacity=".7">
+<path d="M70 262 a22 22 0 0 1 0 -30"/><path d="M60 270 a36 36 0 0 1 0 -46"/>
+<path d="M520 284 a22 22 0 0 0 0 -30"/><path d="M530 292 a36 36 0 0 0 0 -46"/>
+</g>
+<use href="#ap" x="84" y="247"/><use href="#ap" x="186" y="247"/><use href="#ap" x="84" y="300"/><use href="#ap" x="506" y="269"/><use href="#ap" x="396" y="300"/><use href="#ap" x="496" y="312"/>
+<g font-family="Inter,sans-serif" font-size="13" fill="#0b2e36">
+<rect x="402" y="62" width="168" height="92" rx="10" fill="#fff" opacity=".92"/>
+<text x="416" y="86" font-weight="600">UniFi U6+ APs</text>
+<text x="416" y="108">VLAN segmentation</text>
+<text x="416" y="130">WPA3, role-based SSIDs</text>
+</g>
+</svg>
+<figcaption>The camp-wide network I designed and deployed for the Hellenic Navy</figcaption>
+</figure>
+</div></header>
+
+<style>
+.sec h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:28px}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--soft);font-size:15px}
+.job h3{font-size:21px;margin-bottom:4px}
+.job .org{color:var(--g);font-weight:600;margin-bottom:10px}
+.job ul{margin:0;padding-left:20px;max-width:70ch}
+.job li{margin:4px 0}
+.job li::marker{color:var(--a)}
+.small{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:10px}
+.small div{padding:18px;background:var(--mist);border-radius:12px}
+.small h3{font-size:18px}.small p{margin:6px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:700px){.job{grid-template-columns:1fr}}
+</style>
+<section class="band sec" id="work"><div class="wrap">
+<h2>Experience</h2>
+<div class="job">
+<div class="when">Nov 2025 &ndash; Nov 2026<br>Piraeus, Greece</div>
+<div><h3>Network Designer &amp; Implementer</h3><div class="org">Hellenic Navy, Lighthouse Service &middot; IT Department (military service)</div>
+<ul>
+<li>Designed and deployed a secure camp-wide network on a Starlink satellite uplink, with Ubiquiti UniFi U6+ access points and a UniFi Building Bridge linking two buildings.</li>
+<li>Ran and hand-terminated outdoor-rated CAT6 cabling to the T568B standard.</li>
+<li>Implemented VLAN segmentation, WPA3 wireless security, strong passphrases and role-based SSIDs for staff and guests.</li>
+<li>Performed regular firmware updates, network monitoring and troubleshooting.</li>
+<li>Wrote formal project reports in English and Greek for command. Result: stable, secure coverage across the camp, reduced downtime and significant cost savings.</li>
+</ul></div>
+</div>
+<div class="job">
+<div class="when">May 2025 &ndash; Oct 2025<br>Athens, Greece</div>
+<div><h3>Telecommunications Network Technician (Intern)</h3><div class="org">Cosmote &ndash; Deutsche Telekom</div>
+<ul>
+<li>Managed and maintained telephone distribution cabinets.</li>
+<li>Diagnosed and repaired faults on DSL/PSTN subscriber lines.</li>
+<li>Performed line measurements and signal quality checks using ARGUS testers.</li>
+<li>Coordinated repairs with field technical teams.</li>
+</ul></div>
+</div>
+<div class="small">
+<div><h3>Waiter &middot; Kelsey&rsquo;s, Florida, USA</h3><p>Seasonal: 2017, 2018, 2023, 2024. Customer service under pressure, teamwork and international work experience.</p></div>
+<div><h3>Assistant Waiter &middot; W Costa Navarino</h3><p>Seasonal, Jul &ndash; Sep 2022. Fast-paced luxury hospitality, multitasking and problem resolution.</p></div>
+</div>
+</div></section>
+
+<style>
+.labs{background:#0f4c5c;color:#fff}
+.labs h2{color:#fff}
+.lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.lg article{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:22px}
+.lg h3{font-size:21px;margin-bottom:8px}
+.lg p{margin:0;color:#e3f1f3}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;background:var(--a);color:#1c1303;font-weight:600;padding:3px 10px;border-radius:999px}
+</style>
+<section class="band sec labs" id="labs"><div class="wrap">
+<h2>Projects and labs</h2>
+<div class="lg">
+<article><h3>Ethical hacking labs</h3><p>Authorized network reconnaissance against Metasploitable3 from Kali Linux at the University of Derby, with findings mapped to MITRE ATT&amp;CK and OWASP.</p><div class="tags"><span>Nmap</span><span>Netcat</span><span>p0f</span><span>Kali Linux</span></div></article>
+<article><h3>OSINT and cyber threat analysis</h3><p>Investigations with Maltego to map social connections, uncover hidden relationships and analyze open-source data, with a focus on cybercrime and person-of-interest research.</p><div class="tags"><span>Maltego</span><span>Link analysis</span><span>OSINT</span></div></article>
+<article><h3>PC building and IT support</h3><p>Assembling and optimizing computer systems, hardware diagnostics, and hands-on troubleshooting and maintenance.</p><div class="tags"><span>Hardware</span><span>Diagnostics</span><span>Windows / Linux</span></div></article>
+</div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 36px}
+.sk h3{font-size:18px;margin-bottom:8px;padding-bottom:8px;border-bottom:2px solid var(--a)}
+.sk p{margin:0;color:var(--soft)}
+</style>
+<section class="band sec" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="sk" id="skl"></div>
+</div></section>
+
+<style>
+.certs{background:var(--mist)}
+.cl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.cl li{background:var(--bg);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;border-left:3px solid var(--g)}
+.cl b{font-weight:600}.cl span{color:var(--soft);font-size:14px}
+</style>
+<section class="band sec certs" id="certs"><div class="wrap">
+<h2>Certifications</h2>
+<ul class="cl" id="cl"></ul>
+</div></section>
+
+<style>
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.ed div{border-top:3px solid var(--g);padding-top:14px}
+.ed h3{font-size:20px}.ed p{margin:6px 0 0;color:var(--soft)}
+.lang{display:flex;gap:40px;flex-wrap:wrap;margin-top:40px}
+.lang b{display:block;font-family:"Space Grotesk",sans-serif;font-size:26px;color:var(--g)}
+.lang span{color:var(--soft)}
+</style>
+<section class="band sec" id="edu"><div class="wrap">
+<h2>Education</h2>
+<div class="ed">
+<div><h3>University of Derby</h3><p>BSc (Hons) Cyber Security &middot; 2026 &ndash; present</p></div>
+<div><h3>IEK AKMI</h3><p>Network and Telecommunications Technician (EQF Level 5) &middot; 2023 &ndash; 2025</p></div>
+<div><h3>High school diploma</h3><p>2019 &ndash; 2022</p></div>
+</div>
+<div class="lang">
+<div><b>Greek</b><span>Native</span></div>
+<div><b>English</b><span>Proficient (Michigan State University certified); lived and worked in the USA</span></div>
+</div>
+</div></section>
+
+<style>
+.ct{background:#072a33;color:#fff}
+.ct h2{color:#fff;margin-bottom:12px}
+.ct p{color:#b7cfd3;margin:0 0 24px;max-width:60ch}
+.ct .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.ct .addr{font-size:18px;font-weight:600}
+.ct .btn{border-color:#4fb3c4}
+.ct button{min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--a);background:transparent;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.ct button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+footer{margin-top:44px;padding-top:20px;border-top:1px solid #1d4a55;color:#8fb0b6;font-size:14px}
+</style>
+<section class="band ct" id="contact"><div class="wrap">
+<h2>Let&rsquo;s talk</h2>
+<p>Open to entry-level or part-time roles in networking, IT support and cybersecurity. References available on request.</p>
+<div class="row">
+<a class="btn p" href="mailto:giannispanigyrakis33@gmail.com">Email me</a>
+<span class="addr">giannispanigyrakis33@gmail.com</span>
+<button id="cp" type="button">Copy email</button>
+<a class="btn" style="color:#fff" href="https://www.linkedin.com/in/ioannis-panigyrakis-8618a6247">LinkedIn</a>
+</div>
+<footer>&copy; 2026 Ioannis Panagiotis Panigyrakis &middot; Piraeus, Greece</footer>
+</div></section>
+
+<script>
+{
+const skills=[
+["Cybersecurity and OSINT","Network reconnaissance with Nmap and Wireshark, Maltego, threat and link analysis, open-source investigations"],
+["Networking","TCP/IP, VLAN segmentation, routing and switching, Wi-Fi security (WPA2/WPA3), troubleshooting and diagnostics"],
+["Network equipment","Ubiquiti UniFi access points, UniFi Building Bridge and controller, Starlink satellite uplinks"],
+["Structured cabling","RJ45 termination (T568B), patch panel management, CAT cable selection for performance and installation needs"],
+["Operating systems","Windows, Windows Server, Ubuntu, Ubuntu Server, Fedora, Kali Linux, Parrot Security OS"],
+["Software and tools","Maltego, ARGUS line tester, Python, Linux and Windows command line, Microsoft Office"],
+["Hardware","PC assembly, hardware diagnostics, system optimization"],
+["Working style","Clear communicator with users, collaborative in technical teams, quick to pick up new technologies"]];
+document.getElementById('skl').innerHTML=skills.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join('');
+const certs=[
+["Certification in Cybersecurity: Cybercrime Investigations","Maltego"],
+["Mastering Generative AI for Cybersecurity","IBM"],
+["CS50: Introduction to Cybersecurity","HarvardX"],
+["CS50P: Introduction to Programming with Python","HarvardX"],
+["Open-Source Intelligence","Basel Institute on Governance"],
+["Google AI Professional","Google / Coursera"],
+["Wireshark Certification","LabEx"],
+["English Language Certification","Michigan State University"]];
+document.getElementById('cl').innerHTML=certs.map(([n,o])=>`<li><b>${n}</b><span>${o}</span></li>`).join('');
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('giannispanigyrakis33@gmail.com');b.textContent='Copied'}catch(e){b.textContent='Select the address to copy'}setTimeout(()=>b.textContent='Copy email',2000)});
+}
+</script>
+</body>
+</html>
